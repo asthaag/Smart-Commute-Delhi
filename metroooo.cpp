@@ -1,6 +1,3 @@
-
-// Written by : Jagmeet Singh
-
 #include <bits/stdc++.h>
 #include <iostream>
 #include <fstream>
